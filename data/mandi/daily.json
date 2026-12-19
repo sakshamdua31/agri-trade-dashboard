@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 17:09:21 IST",
+  "updated": "2026-12-19 23:38:09 IST",
   "paddy": {
     "history": [
       {
@@ -15297,20 +15297,52 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:07:59 IST",
+        "collected_at": "2026-12-19 23:36:50 IST",
         "commodity": "paddy",
-        "total_markets": 180,
-        "avg_price": 2573,
-        "modal_price": 2445,
-        "max_price": 4000,
-        "min_price": 1700,
+        "total_markets": 182,
+        "avg_price": 2555,
+        "modal_price": 2441,
+        "max_price": 4070,
+        "min_price": 1802,
         "cleaning": {
           "excluded_variety": 0,
           "excluded_market": 0,
           "excluded_band": 0,
-          "outliers_removed": 20
+          "outliers_removed": 18
         },
         "top_markets": [
+          {
+            "market": "Varaseoni APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Kaalimoonch",
+            "modal_price": 4070,
+            "min_price": 4010,
+            "max_price": 4070
+          },
+          {
+            "market": "APMC Mul ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 4050,
+            "min_price": 3600,
+            "max_price": 4230
+          },
+          {
+            "market": "APMC Chamorshi ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 4015,
+            "min_price": 3500,
+            "max_price": 4158
+          },
+          {
+            "market": "Obedullaganj APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Basmati 1509",
+            "modal_price": 4000,
+            "min_price": 3005,
+            "max_price": 4000
+          },
           {
             "market": "Khambhat(Grain Market) APMC",
             "state": "Gujarat",
@@ -15328,12 +15360,12 @@
             "max_price": 4000
           },
           {
-            "market": "Narayanpet APMC",
-            "state": "Telangana",
-            "variety": "Paddy RNR new",
-            "modal_price": 3981,
-            "min_price": 2770,
-            "max_price": 3981
+            "market": "Varaseoni APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Kaalimoonch",
+            "modal_price": 3965,
+            "min_price": 3660,
+            "max_price": 3965
           },
           {
             "market": "Davangere APMC",
@@ -15342,38 +15374,6 @@
             "modal_price": 3957,
             "min_price": 3678,
             "max_price": 4011
-          },
-          {
-            "market": "APMC Savali ",
-            "state": "Maharashtra",
-            "variety": "Other",
-            "modal_price": 3920,
-            "min_price": 3740,
-            "max_price": 4010
-          },
-          {
-            "market": "Chamarajanagar APMC",
-            "state": "Karnataka",
-            "variety": "Paddy Medium",
-            "modal_price": 3900,
-            "min_price": 2300,
-            "max_price": 3900
-          },
-          {
-            "market": "Paatan APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Basmati",
-            "modal_price": 3900,
-            "min_price": 3500,
-            "max_price": 4810
-          },
-          {
-            "market": "Gangavathi APMC",
-            "state": "Karnataka",
-            "variety": "Paddy RNR new",
-            "modal_price": 3801,
-            "min_price": 3507,
-            "max_price": 4100
           }
         ],
         "arrival_date": "19/12/2026"
@@ -30665,13 +30665,13 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:08:07 IST",
+        "collected_at": "2026-12-19 23:36:59 IST",
         "commodity": "wheat",
         "total_markets": 188,
-        "avg_price": 2788,
-        "modal_price": 2783,
-        "max_price": 3231,
-        "min_price": 2411,
+        "avg_price": 2776,
+        "modal_price": 2750,
+        "max_price": 3300,
+        "min_price": 2300,
         "cleaning": {
           "excluded_variety": 0,
           "excluded_market": 0,
@@ -30680,68 +30680,68 @@
         },
         "top_markets": [
           {
-            "market": "Mhow (Ambedkar Nagar) APMC",
+            "market": "Daloda APMC",
             "state": "Madhya Pradesh",
             "variety": "Wheat",
-            "modal_price": 3231,
-            "min_price": 2650,
-            "max_price": 3231
+            "modal_price": 3300,
+            "min_price": 2601,
+            "max_price": 3400
           },
           {
-            "market": "Rahatgarh APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Mill Quality",
-            "modal_price": 3180,
-            "min_price": 2200,
-            "max_price": 3180
-          },
-          {
-            "market": "Sonkatch APMC",
+            "market": "Sailana APMC",
             "state": "Madhya Pradesh",
             "variety": "Wheat",
-            "modal_price": 3170,
-            "min_price": 2630,
-            "max_price": 3170
+            "modal_price": 3272,
+            "min_price": 2695,
+            "max_price": 3321
           },
           {
-            "market": "Rajgarh APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Wheat",
-            "modal_price": 3151,
-            "min_price": 2702,
-            "max_price": 3151
-          },
-          {
-            "market": "Dahod APMC",
-            "state": "Gujarat",
-            "variety": "147 Average",
-            "modal_price": 3100,
-            "min_price": 3025,
-            "max_price": 3200
-          },
-          {
-            "market": "Sehore APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Sharbati",
-            "modal_price": 3099,
-            "min_price": 2900,
-            "max_price": 3135
-          },
-          {
-            "market": "Rajkot APMC",
-            "state": "Gujarat",
-            "variety": "Sharbati",
-            "modal_price": 3075,
-            "min_price": 2800,
-            "max_price": 3355
-          },
-          {
-            "market": "APMC Gangapur ",
+            "market": "APMC Karjat ",
             "state": "Maharashtra",
             "variety": "Other",
-            "modal_price": 3073,
-            "min_price": 2836,
-            "max_price": 3360
+            "modal_price": 3250,
+            "min_price": 3000,
+            "max_price": 3500
+          },
+          {
+            "market": "Mandsaur APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Wheat",
+            "modal_price": 3200,
+            "min_price": 2601,
+            "max_price": 3495
+          },
+          {
+            "market": "APMC Malegaon ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 3141,
+            "min_price": 2612,
+            "max_price": 3415
+          },
+          {
+            "market": "Guna APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Wheat",
+            "modal_price": 3125,
+            "min_price": 2640,
+            "max_price": 5310
+          },
+          {
+            "market": "Ujjain APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Local",
+            "modal_price": 3105,
+            "min_price": 3105,
+            "max_price": 3105
+          },
+          {
+            "market": "APMC Parbhani ",
+            "state": "Maharashtra",
+            "variety": "Maharashtra 2189",
+            "modal_price": 3100,
+            "min_price": 2700,
+            "max_price": 3200
           }
         ],
         "arrival_date": "19/12/2026"
@@ -45905,20 +45905,60 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:08:15 IST",
+        "collected_at": "2026-12-19 23:37:06 IST",
         "commodity": "maize",
-        "total_markets": 187,
-        "avg_price": 2618,
-        "modal_price": 2626,
-        "max_price": 3000,
-        "min_price": 2275,
+        "total_markets": 194,
+        "avg_price": 2630,
+        "modal_price": 2620,
+        "max_price": 3060,
+        "min_price": 2200,
         "cleaning": {
           "excluded_variety": 0,
           "excluded_market": 0,
           "excluded_band": 0,
-          "outliers_removed": 13
+          "outliers_removed": 6
         },
         "top_markets": [
+          {
+            "market": "HarappanaHalli APMC",
+            "state": "Karnataka",
+            "variety": "Hybrid/Local",
+            "modal_price": 3060,
+            "min_price": 3060,
+            "max_price": 3060
+          },
+          {
+            "market": "Shikaripura APMC",
+            "state": "Karnataka",
+            "variety": "Local",
+            "modal_price": 3059,
+            "min_price": 2900,
+            "max_price": 3100
+          },
+          {
+            "market": "Bagalkot APMC",
+            "state": "Karnataka",
+            "variety": "Hybrid/Local",
+            "modal_price": 3049,
+            "min_price": 1930,
+            "max_price": 3081
+          },
+          {
+            "market": "Kurnool APMC",
+            "state": "Andhra Pradesh",
+            "variety": "Local",
+            "modal_price": 3039,
+            "min_price": 2511,
+            "max_price": 3039
+          },
+          {
+            "market": "Holalkere APMC",
+            "state": "Karnataka",
+            "variety": "Yellow",
+            "modal_price": 3031,
+            "min_price": 2800,
+            "max_price": 3100
+          },
           {
             "market": "APMC Gangapur ",
             "state": "Maharashtra",
@@ -45928,59 +45968,19 @@
             "max_price": 3000
           },
           {
+            "market": "Vijayapura APMC",
+            "state": "Karnataka",
+            "variety": "Hybrid/Local",
+            "modal_price": 2970,
+            "min_price": 2823,
+            "max_price": 3000
+          },
+          {
             "market": "APMC Vaduj ",
             "state": "Maharashtra",
             "variety": "Deshi Red",
             "modal_price": 2950,
             "min_price": 2900,
-            "max_price": 3000
-          },
-          {
-            "market": "Malpura APMC",
-            "state": "Rajasthan",
-            "variety": "Other",
-            "modal_price": 2950,
-            "min_price": 2500,
-            "max_price": 3000
-          },
-          {
-            "market": "Zaheerabad APMC",
-            "state": "Telangana",
-            "variety": "Local",
-            "modal_price": 2944,
-            "min_price": 2944,
-            "max_price": 2944
-          },
-          {
-            "market": "APMC Karjat ",
-            "state": "Maharashtra",
-            "variety": "Other",
-            "modal_price": 2900,
-            "min_price": 2800,
-            "max_price": 3000
-          },
-          {
-            "market": "Seoni APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Local",
-            "modal_price": 2900,
-            "min_price": 2400,
-            "max_price": 2950
-          },
-          {
-            "market": "Himatnagar APMC",
-            "state": "Gujarat",
-            "variety": "Yellow",
-            "modal_price": 2900,
-            "min_price": 2855,
-            "max_price": 3005
-          },
-          {
-            "market": "Bhiloda APMC",
-            "state": "Gujarat",
-            "variety": "Other",
-            "modal_price": 2900,
-            "min_price": 2800,
             "max_price": 3000
           }
         ],
@@ -61992,28 +61992,20 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:08:26 IST",
+        "collected_at": "2026-12-19 23:37:16 IST",
         "commodity": "tur",
-        "total_markets": 154,
-        "avg_price": 7703,
-        "modal_price": 7182,
-        "max_price": 10300,
+        "total_markets": 142,
+        "avg_price": 8276,
+        "modal_price": 8500,
+        "max_price": 10200,
         "min_price": 4250,
         "cleaning": {
-          "excluded_variety": 26,
+          "excluded_variety": 38,
           "excluded_market": 19,
           "excluded_band": 0,
           "outliers_removed": 1
         },
         "top_markets": [
-          {
-            "market": "Palakkad Market",
-            "state": "Keralam",
-            "variety": "Average (Whole)",
-            "modal_price": 10300,
-            "min_price": 9500,
-            "max_price": 11000
-          },
           {
             "market": "Dhamnod APMC",
             "state": "Madhya Pradesh",
@@ -62021,6 +62013,14 @@
             "modal_price": 10200,
             "min_price": 6510,
             "max_price": 10200
+          },
+          {
+            "market": "Dharur APMC",
+            "state": "Telangana",
+            "variety": "Other",
+            "modal_price": 10030,
+            "min_price": 10030,
+            "max_price": 10030
           },
           {
             "market": "Narayanpet APMC",
@@ -62037,6 +62037,14 @@
             "modal_price": 10000,
             "min_price": 9800,
             "max_price": 10325
+          },
+          {
+            "market": "APMC Akot ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 10000,
+            "min_price": 8450,
+            "max_price": 10040
           },
           {
             "market": "Raichur APMC",
@@ -62061,14 +62069,6 @@
             "modal_price": 9809,
             "min_price": 8212,
             "max_price": 10733
-          },
-          {
-            "market": "Hungund APMC",
-            "state": "Karnataka",
-            "variety": "Arhar (Whole)",
-            "modal_price": 9750,
-            "min_price": 9500,
-            "max_price": 10000
           }
         ],
         "arrival_date": "19/12/2026"
@@ -77104,59 +77104,43 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:08:35 IST",
+        "collected_at": "2026-12-19 23:37:24 IST",
         "commodity": "gram",
-        "total_markets": 137,
-        "avg_price": 6851,
-        "modal_price": 6900,
-        "max_price": 7750,
-        "min_price": 5850,
+        "total_markets": 173,
+        "avg_price": 6914,
+        "modal_price": 6911,
+        "max_price": 7700,
+        "min_price": 6150,
         "cleaning": {
-          "excluded_variety": 31,
-          "excluded_market": 2,
-          "excluded_band": 13,
-          "outliers_removed": 17
+          "excluded_variety": 0,
+          "excluded_market": 0,
+          "excluded_band": 7,
+          "outliers_removed": 20
         },
         "top_markets": [
           {
-            "market": "APMC Amarawati ",
+            "market": "APMC Sangli ",
             "state": "Maharashtra",
             "variety": "Other",
-            "modal_price": 7750,
-            "min_price": 7500,
-            "max_price": 8000
+            "modal_price": 7700,
+            "min_price": 7200,
+            "max_price": 8200
           },
           {
-            "market": "APMC Jamkhed ",
+            "market": "Sadulshahar APMC",
+            "state": "Rajasthan",
+            "variety": "Other",
+            "modal_price": 7700,
+            "min_price": 7400,
+            "max_price": 7850
+          },
+          {
+            "market": "APMC Akot ",
             "state": "Maharashtra",
-            "variety": "Other",
-            "modal_price": 7750,
-            "min_price": 7500,
-            "max_price": 8000
-          },
-          {
-            "market": "Rawla APMC",
-            "state": "Rajasthan",
-            "variety": "Local",
-            "modal_price": 7668,
-            "min_price": 7305,
-            "max_price": 8230
-          },
-          {
-            "market": "Ashoknagar APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Gram",
-            "modal_price": 7605,
-            "min_price": 7065,
-            "max_price": 7605
-          },
-          {
-            "market": "Hanumangarh APMC",
-            "state": "Rajasthan",
-            "variety": "Other",
+            "variety": "Average (Whole)",
             "modal_price": 7600,
-            "min_price": 7550,
-            "max_price": 7600
+            "min_price": 6495,
+            "max_price": 7640
           },
           {
             "market": "Kalaburagi APMC",
@@ -77173,6 +77157,22 @@
             "modal_price": 7450,
             "min_price": 6411,
             "max_price": 7591
+          },
+          {
+            "market": "Lasalgaon(Niphad) ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 7401,
+            "min_price": 7401,
+            "max_price": 7401
+          },
+          {
+            "market": "Urvakonda APMC",
+            "state": "Andhra Pradesh",
+            "variety": "Other",
+            "modal_price": 7400,
+            "min_price": 6800,
+            "max_price": 7700
           },
           {
             "market": "Narsinghpur APMC",
@@ -92280,17 +92280,17 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:08:43 IST",
+        "collected_at": "2026-12-19 23:37:33 IST",
         "commodity": "onion",
-        "total_markets": 106,
-        "avg_price": 2946,
+        "total_markets": 117,
+        "avg_price": 3017,
         "modal_price": 2800,
         "max_price": 6000,
-        "min_price": 950,
+        "min_price": 1017,
         "cleaning": {
           "excluded_variety": 0,
-          "excluded_market": 91,
-          "excluded_band": 2,
+          "excluded_market": 78,
+          "excluded_band": 5,
           "outliers_removed": 0
         },
         "top_markets": [
@@ -92303,20 +92303,20 @@
             "max_price": 6000
           },
           {
-            "market": "North Paravur Market",
-            "state": "Keralam",
-            "variety": "1st Sort",
-            "modal_price": 6000,
-            "min_price": 5400,
-            "max_price": 6200
-          },
-          {
             "market": "Ladwa APMC",
             "state": "Haryana",
             "variety": "Other",
             "modal_price": 6000,
             "min_price": 5000,
             "max_price": 6000
+          },
+          {
+            "market": "Thodupuzha Market",
+            "state": "Keralam",
+            "variety": "Big",
+            "modal_price": 5900,
+            "min_price": 5700,
+            "max_price": 5900
           },
           {
             "market": "Tindivanam RM",
@@ -92327,36 +92327,36 @@
             "max_price": 5800
           },
           {
+            "market": "Chelakkara Market",
+            "state": "Keralam",
+            "variety": "Big",
+            "modal_price": 5700,
+            "min_price": 5600,
+            "max_price": 5800
+          },
+          {
+            "market": "Boudh APMC",
+            "state": "Odisha",
+            "variety": "Other",
+            "modal_price": 5500,
+            "min_price": 5000,
+            "max_price": 6000
+          },
+          {
+            "market": "Barahat APMC",
+            "state": "Bihar",
+            "variety": "Medium",
+            "modal_price": 5500,
+            "min_price": 5000,
+            "max_price": 6000
+          },
+          {
             "market": "New Grain Market , Panchkula APMC",
             "state": "Haryana",
             "variety": "Other",
             "modal_price": 5400,
             "min_price": 5300,
             "max_price": 5500
-          },
-          {
-            "market": "Perumbavoor Market",
-            "state": "Keralam",
-            "variety": "Onion",
-            "modal_price": 5400,
-            "min_price": 5000,
-            "max_price": 6000
-          },
-          {
-            "market": "Thuraiyur RM",
-            "state": "Tamil Nadu",
-            "variety": "Bellary",
-            "modal_price": 5250,
-            "min_price": 5000,
-            "max_price": 5500
-          },
-          {
-            "market": "Kottayam Market",
-            "state": "Keralam",
-            "variety": "Big",
-            "modal_price": 5200,
-            "min_price": 5000,
-            "max_price": 5400
           }
         ],
         "arrival_date": "19/12/2026"
@@ -104424,28 +104424,20 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:08:52 IST",
+        "collected_at": "2026-12-19 23:37:41 IST",
         "commodity": "soybean",
-        "total_markets": 176,
+        "total_markets": 177,
         "avg_price": 7134,
-        "modal_price": 7139,
-        "max_price": 7491,
-        "min_price": 6705,
+        "modal_price": 7150,
+        "max_price": 7471,
+        "min_price": 6695,
         "cleaning": {
           "excluded_variety": 0,
-          "excluded_market": 11,
+          "excluded_market": 8,
           "excluded_band": 0,
-          "outliers_removed": 13
+          "outliers_removed": 15
         },
         "top_markets": [
-          {
-            "market": "Petlawad APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Soyabeen",
-            "modal_price": 7491,
-            "min_price": 6302,
-            "max_price": 7491
-          },
           {
             "market": "Zaheerabad APMC",
             "state": "Telangana",
@@ -104453,6 +104445,14 @@
             "modal_price": 7471,
             "min_price": 7201,
             "max_price": 7472
+          },
+          {
+            "market": "APMC Loha ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 7450,
+            "min_price": 7350,
+            "max_price": 7525
           },
           {
             "market": "Bhainsa APMC",
@@ -104471,20 +104471,20 @@
             "max_price": 7480
           },
           {
+            "market": "Sendhwa APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Soyabeen",
+            "modal_price": 7370,
+            "min_price": 7270,
+            "max_price": 7675
+          },
+          {
             "market": "A lot APMC",
             "state": "Madhya Pradesh",
             "variety": "Soyabeen",
             "modal_price": 7370,
             "min_price": 6700,
             "max_price": 7370
-          },
-          {
-            "market": "Vidisha APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Soyabeen",
-            "modal_price": 7362,
-            "min_price": 6000,
-            "max_price": 7362
           },
           {
             "market": "Sarangpur APMC",
@@ -104495,12 +104495,12 @@
             "max_price": 7355
           },
           {
-            "market": "Bhikangaon APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Soyabeen",
-            "modal_price": 7355,
-            "min_price": 6805,
-            "max_price": 7355
+            "market": "APMC Majalgaon ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 7351,
+            "min_price": 5500,
+            "max_price": 7468
           }
         ],
         "arrival_date": "19/12/2026"
@@ -116720,18 +116720,18 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:09:16 IST",
+        "collected_at": "2026-12-19 23:38:04 IST",
         "commodity": "mustard",
-        "total_markets": 61,
-        "avg_price": 7590,
-        "modal_price": 7600,
+        "total_markets": 98,
+        "avg_price": 7572,
+        "modal_price": 7605,
         "max_price": 8801,
-        "min_price": 6399,
+        "min_price": 6200,
         "cleaning": {
           "excluded_variety": 0,
           "excluded_market": 0,
-          "excluded_band": 1,
-          "outliers_removed": 1
+          "excluded_band": 7,
+          "outliers_removed": 2
         },
         "top_markets": [
           {
@@ -116739,7 +116739,7 @@
             "state": "Madhya Pradesh",
             "variety": "Mustard",
             "modal_price": 8801,
-            "min_price": 8801,
+            "min_price": 7805,
             "max_price": 8801
           },
           {
@@ -116767,6 +116767,14 @@
             "max_price": 8515
           },
           {
+            "market": "Mandsaur APMC",
+            "state": "Madhya Pradesh",
+            "variety": "Mustard",
+            "modal_price": 8400,
+            "min_price": 7701,
+            "max_price": 8400
+          },
+          {
             "market": "Morena APMC",
             "state": "Madhya Pradesh",
             "variety": "Mustard",
@@ -116775,28 +116783,20 @@
             "max_price": 8600
           },
           {
+            "market": "Tonk APMC",
+            "state": "Rajasthan",
+            "variety": "Mustard",
+            "modal_price": 8300,
+            "min_price": 8300,
+            "max_price": 8300
+          },
+          {
             "market": "Malpura APMC",
             "state": "Rajasthan",
             "variety": "Other",
             "modal_price": 8250,
             "min_price": 8000,
             "max_price": 8600
-          },
-          {
-            "market": "Samraniyan APMC",
-            "state": "Rajasthan",
-            "variety": "Other",
-            "modal_price": 8200,
-            "min_price": 8200,
-            "max_price": 8200
-          },
-          {
-            "market": "Sabalgarh APMC",
-            "state": "Madhya Pradesh",
-            "variety": "Mustard",
-            "modal_price": 8170,
-            "min_price": 8030,
-            "max_price": 8170
           }
         ],
         "arrival_date": "19/12/2026"
@@ -127968,11 +127968,11 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:09:00 IST",
+        "collected_at": "2026-12-19 23:37:50 IST",
         "commodity": "groundnut",
-        "total_markets": 95,
-        "avg_price": 7250,
-        "modal_price": 7250,
+        "total_markets": 108,
+        "avg_price": 7204,
+        "modal_price": 7138,
         "max_price": 9000,
         "min_price": 5162,
         "cleaning": {
@@ -135096,13 +135096,13 @@
       {
         "date": "2026-12-19",
         "session": "evening",
-        "collected_at": "2026-12-19 17:09:07 IST",
+        "collected_at": "2026-12-19 23:37:56 IST",
         "commodity": "sunflower",
-        "total_markets": 4,
-        "avg_price": 6740,
+        "total_markets": 6,
+        "avg_price": 6664,
         "modal_price": 6616,
         "max_price": 7800,
-        "min_price": 5926,
+        "min_price": 5911,
         "cleaning": {
           "excluded_variety": 0,
           "excluded_market": 0,
@@ -135117,6 +135117,14 @@
             "modal_price": 7800,
             "min_price": 7800,
             "max_price": 7800
+          },
+          {
+            "market": "Vijayapura APMC",
+            "state": "Karnataka",
+            "variety": "Sunflower",
+            "modal_price": 7117,
+            "min_price": 6733,
+            "max_price": 7500
           },
           {
             "market": "Raichur APMC",
@@ -135141,6 +135149,14 @@
             "modal_price": 5926,
             "min_price": 5826,
             "max_price": 6026
+          },
+          {
+            "market": "APMC Pachora ",
+            "state": "Maharashtra",
+            "variety": "Other",
+            "modal_price": 5911,
+            "min_price": 5500,
+            "max_price": 6325
           }
         ],
         "arrival_date": "19/12/2026"
